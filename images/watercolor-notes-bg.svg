@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 520" role="img" aria-label="Watercolor musical background">
+  <rect width="1400" height="520" fill="#f6f2ff"/>
+  <g opacity="0.45">
+    <circle cx="130" cy="180" r="80" fill="#c9b8ff"/>
+    <circle cx="260" cy="210" r="62" fill="#bba8ff"/>
+    <circle cx="420" cy="140" r="45" fill="#decdfd"/>
+    <circle cx="980" cy="130" r="70" fill="#d4c4ff"/>
+    <circle cx="1160" cy="185" r="50" fill="#c4b0ff"/>
+  </g>
+  <g opacity="0.22">
+    <circle cx="620" cy="160" r="30" fill="#a98efb"/>
+    <circle cx="700" cy="115" r="18" fill="#a98efb"/>
+    <circle cx="760" cy="92" r="12" fill="#a98efb"/>
+    <circle cx="820" cy="76" r="9" fill="#a98efb"/>
+  </g>
+  <path d="M40 360 C200 290, 320 390, 470 338 C610 290, 760 370, 910 330 C1030 296, 1200 350, 1360 315"
+    fill="none" stroke="#8e78dc" stroke-width="4" opacity="0.65"/>
+  <path d="M40 382 C200 312, 320 410, 470 358 C610 310, 760 390, 910 350 C1030 316, 1200 370, 1360 335"
+    fill="none" stroke="#a591ea" stroke-width="2.8" opacity="0.6"/>
+  <g fill="#5a4bb1" opacity="0.88">
+    <path d="M124 300 L124 236 L182 220 L182 285" stroke="#5a4bb1" stroke-width="6" fill="none"/>
+    <circle cx="124" cy="307" r="13"/>
+    <circle cx="182" cy="292" r="13"/>
+    <path d="M350 320 L350 258 L402 245" stroke="#5a4bb1" stroke-width="6" fill="none"/>
+    <circle cx="350" cy="326" r="12"/>
+    <circle cx="402" cy="252" r="12"/>
+    <path d="M1040 310 L1040 250 L1090 236" stroke="#5a4bb1" stroke-width="6" fill="none"/>
+    <circle cx="1040" cy="318" r="12"/>
+    <circle cx="1090" cy="244" r="12"/>
+  </g>
+</svg>

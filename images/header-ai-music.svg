@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-label="AI and music watercolor theme">
+  <rect width="900" height="420" fill="#f7f3ff"/>
+  <g opacity="0.4">
+    <circle cx="120" cy="190" r="74" fill="#cbbcff"/>
+    <circle cx="230" cy="220" r="54" fill="#bbaaff"/>
+    <circle cx="350" cy="150" r="38" fill="#ddd2ff"/>
+    <circle cx="710" cy="126" r="62" fill="#cfc0ff"/>
+  </g>
+  <text x="56" y="78" font-size="34" fill="#4f3fa1" font-family="Arial, sans-serif">Deep Learning in Music Generation</text>
+  <path d="M20 305 C170 250, 310 350, 470 300 C620 252, 760 336, 900 292" fill="none" stroke="#8370d6" stroke-width="4"/>
+  <path d="M20 328 C170 274, 310 372, 470 322 C620 274, 760 358, 900 314" fill="none" stroke="#a08ee8" stroke-width="3"/>
+  <rect x="62" y="122" width="304" height="132" rx="14" fill="#ffffff" stroke="#d7cdf7"/>
+  <text x="85" y="165" font-size="22" fill="#43348f" font-family="Arial, sans-serif">AI learns musical patterns</text>
+  <text x="85" y="198" font-size="16" fill="#5f5a7a" font-family="Arial, sans-serif">Rhythm, harmony, melody, timbre</text>
+  <rect x="420" y="122" width="308" height="132" rx="14" fill="#ffffff" stroke="#d7cdf7"/>
+  <text x="446" y="165" font-size="22" fill="#43348f" font-family="Arial, sans-serif">Model creates new music</text>
+  <text x="446" y="198" font-size="16" fill="#5f5a7a" font-family="Arial, sans-serif">Style controlled by prompts</text>
+  <g fill="#5a4bb1">
+    <path d="M520 228 L520 275 L565 265" stroke="#5a4bb1" stroke-width="5" fill="none"/>
+    <circle cx="520" cy="282" r="11"/>
+    <circle cx="565" cy="272" r="11"/>
+    <path d="M660 234 L660 281 L705 271" stroke="#5a4bb1" stroke-width="5" fill="none"/>
+    <circle cx="660" cy="288" r="11"/>
+    <circle cx="705" cy="278" r="11"/>
+  </g>
+</svg>

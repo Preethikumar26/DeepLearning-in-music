@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chapter 8 | Deep Learning in Music Generation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <script>
+      document.documentElement.setAttribute(
+        "data-theme",
+        localStorage.getItem("theme") || "light",
+      );
+    </script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <p class="eyebrow">AI & Music</p>
+          <h1>Deep Learning</h1>
+          <p style="margin: 0.2rem 0 0; font-size: 0.8rem; opacity: 0.9">
+            Music Generation
+          </p>
+        </div>
+        <nav>
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="introduction.html" class="nav-link"
+            >Introduction to Deep Learning</a
+          >
+          <a href="music-ai.html" class="nav-link">Music and AI</a>
+          <a href="models.html" class="nav-link">Deep Learning Models</a>
+          <a href="representation.html" class="nav-link"
+            >Music Representation</a
+          >
+          <a href="applications.html" class="nav-link">Applications</a>
+          <a href="challenges.html" class="nav-link">Advantages & Challenges</a>
+          <a href="future.html" class="nav-link">Future of AI Music</a>
+          <a href="references.html" class="nav-link active"
+            >Chapter 8: References</a
+          >
+        </nav>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+            Menu
+          </button>
+          <p class="project-meta">Chapter 8</p>
+        </header>
+
+        <section class="chapter-header card">
+          <p class="eyebrow">Chapter 8</p>
+          <h2>References</h2>
+          <p>
+            This page compiles key academic papers, conference proceedings, and
+            research sources organized by chapter topic. Each reference includes
+            a brief introduction explaining its relevance.
+          </p>
+        </section>
+
+        <div class="topic-slider" id="topicSlider">
+          <div class="slider-container">
+            <a href="#ch1" class="slider-item">Ch. 1 - Introduction</a>
+            <a href="#ch2" class="slider-item">Ch. 2 - Music & AI</a>
+            <a href="#ch3" class="slider-item">Ch. 3 - Models</a>
+            <a href="#ch4" class="slider-item">Ch. 4 - Representation</a>
+            <a href="#ch5" class="slider-item">Ch. 5 - Applications</a>
+            <a href="#ch6" class="slider-item">Ch. 6 - Challenges</a>
+            <a href="#ch7" class="slider-item">Ch. 7 - Future</a>
+            <a href="#reference-resources" class="slider-item"
+              >Ch. 8 - References</a
+            >
+          </div>
+          <button
+            class="slider-btn slider-up"
+            id="sliderUp"
+            aria-label="Scroll up"
+          >
+            ↑
+          </button>
+          <button
+            class="slider-btn slider-down"
+            id="sliderDown"
+            aria-label="Scroll down"
+          >
+            ↓
+          </button>
+        </div>
+
+        <section class="section-grid references-grid">
+          <!-- CHAPTER 1: Introduction to Deep Learning -->
+          <article class="card section-card reference-card" id="ch1">
+            <span class="tag">CHAPTER 1</span>
+            <h3>Introduction to Deep Learning</h3>
+            <ul style="margin: 1.5rem 0; padding-left: 0; list-style: none">
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Goodfellow, I., Bengio, Y., & Courville, A. (2016)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >Deep Learning. MIT Press.</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Comprehensive textbook covering neural networks, training
+                  algorithms, backpropagation, and deep architectures. Essential
+                  foundation for understanding how deep learning systems learn
+                  patterns.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >LeCun, Y., Bengio, Y., & Hinton, G. (2015)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >Nature, 521(7553), 436–444.</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Landmark review by three pioneers. Introduces key deep
+                  learning concepts to broad scientific audience and explains
+                  why deep learning is transformative.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Hochreiter, S., & Schmidhuber, J. (1997)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >Neural Computation, 9(8), 1735–1780.</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Seminal LSTM paper solving the vanishing gradient problem.
+                  LSTMs are critical for music generation because they learn
+                  long-term dependencies in sequences.
+                </p>
+              </li>
+            </ul>
+          </article>
+
+          <!-- CHAPTER 2: Music and AI -->
+          <article class="card section-card reference-card" id="ch2">
+            <span class="tag">CHAPTER 2</span>
+            <h3>Music and AI</h3>
+            <ul style="margin: 1.5rem 0; padding-left: 0; list-style: none">
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Briot, J. P., Hadjeres, G., & Pachet, F. (2020)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >IEEE/ACM Transactions on Audio, Speech, and Language
+                  Processing, 28, 1974–1996.</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Comprehensive survey covering RNNs, VAEs, GANs, and
+                  Transformers. Essential for understanding evolution from
+                  rule-based systems to neural approaches.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Hawthorne, C., Elsen, E., Song, J., et al. (2019)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >In International Conference on Machine Learning (ICML).</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Onsets and Frames demonstrates automatic music transcription.
+                  Shows how AI understands musical structure at individual note
+                  level with high accuracy.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Simon, I., Roberts, A., Raffel, C., et al. (2020)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >arXiv:2009.05646</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Explores latent space of AI-generated musical scores.
+                  Investigates what patterns models learn and how to interpret
+                  them.
+                </p>
+              </li>
+            </ul>
+          </article>
+
+          <!-- CHAPTER 3: Deep Learning Models -->
+          <article class="card section-card reference-card" id="ch3">
+            <span class="tag">CHAPTER 3</span>
+            <h3>Deep Learning Models for Music</h3>
+            <ul style="margin: 1.5rem 0; padding-left: 0; list-style: none">
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Hochreiter, S., & Schmidhuber, J. (1997)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >Neural Computation, 9(8), 1735–1780.</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Foundation of LSTM networks. The workhorse architecture for
+                  music generation before Transformers. Explains gating
+                  mechanisms for improved learning.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Goodfellow, I., et al. (2014)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >In Advances in Neural Information Processing Systems
+                  (NeurIPS).</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Introduces Generative Adversarial Networks (GANs). Competitive
+                  learning framework for high-quality music synthesis and
+                  generation.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Vaswani, A., Shazeer, N., Parmar, N., et al. (2017)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >In Advances in Neural Information Processing Systems
+                  (NeurIPS).</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Attention Is All You Need introduces Transformer architecture.
+                  Revolutionized music generation with superior long-range
+                  coherence and parallelization.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Huang, C. Z. A., Vaswani, A., Uszkoreit, J., et al.
+                  (2019)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >In International Conference on Learning Representations
+                  (ICLR).</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Music Transformer applies self-attention to music.
+                  Demonstrates coherent 4+ minute piano compositions with
+                  improved harmonic structure.
+                </p>
+              </li>
+            </ul>
+          </article>
+
+          <!-- CHAPTER 4: Music Representation -->
+          <article class="card section-card reference-card" id="ch4">
+            <span class="tag">CHAPTER 4</span>
+            <h3>Music Representation for Machine Learning</h3>
+            <ul style="margin: 1.5rem 0; padding-left: 0; list-style: none">
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Raffel, C., McVay, B., Huang, R. J., et al. (2017)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >In International Society for Music Information Retrieval
+                  Conference (ISMIR).</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Pretty_midi provides tools for MIDI data. Most common symbolic
+                  representation for AI music generation, easy to parse and
+                  process.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Pauwels, K., Salah, A. A., & Hardman, L. (2018)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >Frontiers in Psychology, 9, 557.</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Bridging score notation and performance. Addresses gap between
+                  what's written in sheet music and how it sounds—important for
+                  realistic synthesis.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Choi, K., Fazekas, G., Sandler, M., & Cho, K. (2017)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >IEEE Transactions on Medical Imaging, 34(4).</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Explains spectrogram representations and CNN processing for
+                  audio. Essential for waveform generation and synthesis.
+                </p>
+              </li>
+            </ul>
+          </article>
+
+          <!-- CHAPTER 5: Applications -->
+          <article class="card section-card reference-card" id="ch5">
+            <span class="tag">CHAPTER 5</span>
+            <h3>Applications and Real-World Use Cases</h3>
+            <ul style="margin: 1.5rem 0; padding-left: 0; list-style: none">
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Hawthorne, C., Elsen, E., Song, J., et al. (2019)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >In International Conference on Machine Learning (ICML).</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Music transcription application. Useful in film studios, music
+                  analysis, and education for automating transcription.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Liang, F., Gotham, M. R., Johnson, M., & Shotton, J.
+                  (2021)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >In International Computer Music Conference (ICMC).</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Automatic stylistic composition of Bach chorales. Shows how AI
+                  learns classical style and generates in specific composer's
+                  voice.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Agostinelli, A., Denk, T. I., Borsos, Z., et al.
+                  (2023)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >arXiv:2301.11489</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  MusicLM: Latest text-to-music breakthrough. Practical for
+                  content creators, game developers, and streaming platforms.
+                </p>
+              </li>
+            </ul>
+          </article>
+
+          <!-- CHAPTER 6: Challenges -->
+          <article class="card section-card reference-card" id="ch6">
+            <span class="tag">CHAPTER 6</span>
+            <h3>Challenges and Ethical Considerations</h3>
+            <ul style="margin: 1.5rem 0; padding-left: 0; list-style: none">
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Hadjeres, G., Pachet, F., & Nielsen, F. (2017)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >In International Conference on Machine Learning (ICML).</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  DeepBach demonstrates steerable generation. Addresses
+                  controllability as key challenge in guiding AI toward desired
+                  characteristics.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Hernandez-Olivan, C., & Beltran, J. R. (2021)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >Information Processing & Management, 58(4).</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Music emotion recognition using deep learning. Explores
+                  evaluating and judging emotional expression in generated
+                  music.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >De Barbaro, K., Abdullahi, S., & Johnson, S. P.
+                  (2019)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >Proceedings of the National Academy of Sciences, 116(5).</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Investigates ethical and psychological aspects of human-AI
+                  interaction in creative work and collaborative systems.
+                </p>
+              </li>
+            </ul>
+          </article>
+
+          <!-- CHAPTER 7: Future -->
+          <article class="card section-card reference-card" id="ch7">
+            <span class="tag">CHAPTER 7</span>
+            <h3>Future Directions and Recent Advances (2021–2024)</h3>
+            <ul style="margin: 1.5rem 0; padding-left: 0; list-style: none">
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Agostinelli, A., Denk, T. I., Borsos, Z., et al.
+                  (2023)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >arXiv:2301.11489</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  MusicLM is state-of-the-art text-to-music. Represents frontier
+                  showing direction toward more intuitive AI control.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Wang, S., Zhao, S., & Huang, B. (2023)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >IEEE Transactions on Multimedia.</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Controllable and interpretable music generation. Makes systems
+                  transparent and user-controllable for practical tools and
+                  education.
+                </p>
+              </li>
+              <li
+                style="
+                  margin-bottom: 1.5rem;
+                  padding: 1rem;
+                  background: rgba(90, 75, 177, 0.05);
+                  border-left: 3px solid rgba(90, 75, 177, 0.3);
+                  border-radius: 4px;
+                "
+              >
+                <strong
+                  style="color: #5a4bb1; display: block; margin-bottom: 0.5rem"
+                  >Kar, D., Joty, S. R., & Hian, L. K. (2023)</strong
+                >
+                <em style="display: block; margin-bottom: 0.5rem"
+                  >In AAAI Conference on Artificial Intelligence.</em
+                >
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 0.9rem;
+                    color: #555;
+                    line-height: 1.6;
+                  "
+                >
+                  Hierarchical music structure generation. Shows how AI
+                  generates coherently from notes to entire musical forms.
+                </p>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Key Conferences -->
+          <article
+            class="card section-card reference-card reference-card-wide"
+            id="reference-resources"
+          >
+            <span class="tag">Resources</span>
+            <h3>📚 Key Conferences & Research Venues</h3>
+            <p style="margin: 0.8rem 0; font-size: 0.95rem; color: #555">
+              Stay updated with the latest research in AI music by following
+              these conferences:
+            </p>
+            <ul style="margin: 1rem 0; padding-left: 0; list-style: none">
+              <li
+                style="
+                  margin-bottom: 1rem;
+                  padding-bottom: 1rem;
+                  border-bottom: 1px solid rgba(90, 75, 177, 0.2);
+                "
+              >
+                <strong style="color: #5a4bb1">ISMIR</strong> — International
+                Society for Music Information Retrieval<br />
+                <span style="font-size: 0.9rem; color: #666"
+                  >Music understanding, AI, signal processing, music
+                  analysis</span
+                >
+              </li>
+              <li
+                style="
+                  margin-bottom: 1rem;
+                  padding-bottom: 1rem;
+                  border-bottom: 1px solid rgba(90, 75, 177, 0.2);
+                "
+              >
+                <strong style="color: #5a4bb1">ICML, NeurIPS, ICLR</strong> —
+                Top Machine Learning Conferences<br />
+                <span style="font-size: 0.9rem; color: #666"
+                  >Audio, music generation, creative AI systems</span
+                >
+              </li>
+              <li
+                style="
+                  margin-bottom: 1rem;
+                  padding-bottom: 1rem;
+                  border-bottom: 1px solid rgba(90, 75, 177, 0.2);
+                "
+              >
+                <strong style="color: #5a4bb1">ICMC</strong> — International
+                Computer Music Conference<br />
+                <span style="font-size: 0.9rem; color: #666"
+                  >Computer music composition, generation, performance</span
+                >
+              </li>
+              <li
+                style="
+                  margin-bottom: 1rem;
+                  padding-bottom: 1rem;
+                  border-bottom: 1px solid rgba(90, 75, 177, 0.2);
+                "
+              >
+                <strong style="color: #5a4bb1">AAAI</strong> — Association for
+                the Advancement of Artificial Intelligence<br />
+                <span style="font-size: 0.9rem; color: #666"
+                  >AI music, creative systems, applications</span
+                >
+              </li>
+              <li>
+                <strong style="color: #5a4bb1">SMC</strong> — Sound and Music
+                Computing<br />
+                <span style="font-size: 0.9rem; color: #666"
+                  >Computational musicology, audio engineering, interactive
+                  systems</span>
+              </li>
+            </ul>
+          </article>
+        </section>
+
+        <footer class="footer">
+          <p>Deep Learning in Music Generation</p>
+          <p>By: Preethi</p>
+        </footer>
+      </main>
+    </div>
+    <script src="../script.js"></script>
+  </body>
+</html>

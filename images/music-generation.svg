@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="Music generation placeholder">
+  <rect width="720" height="360" fill="#fff4ea"/>
+  <text x="30" y="46" font-size="24" font-family="Arial, sans-serif" fill="#b45309">AI Music Generation Placeholder</text>
+  <rect x="42" y="80" width="300" height="220" rx="14" fill="#ffffff" stroke="#f0c9a7"/>
+  <text x="65" y="120" font-size="18" font-family="Arial, sans-serif" fill="#1f2933">Prompt:</text>
+  <text x="65" y="148" font-size="15" font-family="Arial, sans-serif" fill="#52606d">"Calm piano with ambient strings"</text>
+  <path d="M370 185 L470 185" stroke="#f28b35" stroke-width="4"/>
+  <polygon points="470,175 492,185 470,195" fill="#f28b35"/>
+  <rect x="510" y="80" width="165" height="220" rx="14" fill="#ffffff" stroke="#f0c9a7"/>
+  <path d="M550 125 L550 188" stroke="#1f2933" stroke-width="4"/>
+  <path d="M550 125 L615 110" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="550" cy="198" r="10" fill="#1f2933"/>
+  <circle cx="615" cy="121" r="10" fill="#1f2933"/>
+  <path d="M590 166 L590 229" stroke="#1f2933" stroke-width="4"/>
+  <path d="M590 166 L652 151" stroke="#1f2933" stroke-width="4"/>
+  <circle cx="590" cy="239" r="10" fill="#1f2933"/>
+  <circle cx="652" cy="161" r="10" fill="#1f2933"/>
+</svg>

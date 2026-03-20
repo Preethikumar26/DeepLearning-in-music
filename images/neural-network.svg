@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="Neural network illustration">
+  <rect width="720" height="360" fill="#f8f4ff"/>
+  <text x="30" y="46" font-size="24" font-family="Arial, sans-serif" fill="#4f3fa1">Neural Network Concept</text>
+  <g fill="#6b5ac7">
+    <circle cx="120" cy="100" r="12"/>
+    <circle cx="120" cy="170" r="12"/>
+    <circle cx="120" cy="240" r="12"/>
+
+    <circle cx="300" cy="80" r="12"/>
+    <circle cx="300" cy="130" r="12"/>
+    <circle cx="300" cy="180" r="12"/>
+    <circle cx="300" cy="230" r="12"/>
+    <circle cx="300" cy="280" r="12"/>
+
+    <circle cx="500" cy="115" r="12"/>
+    <circle cx="500" cy="185" r="12"/>
+    <circle cx="500" cy="255" r="12"/>
+  </g>
+  <g stroke="#5d4db5" stroke-width="2" opacity="0.84">
+    <line x1="120" y1="100" x2="300" y2="80"/>
+    <line x1="120" y1="100" x2="300" y2="130"/>
+    <line x1="120" y1="100" x2="300" y2="180"/>
+    <line x1="120" y1="170" x2="300" y2="130"/>
+    <line x1="120" y1="170" x2="300" y2="180"/>
+    <line x1="120" y1="170" x2="300" y2="230"/>
+    <line x1="120" y1="240" x2="300" y2="180"/>
+    <line x1="120" y1="240" x2="300" y2="230"/>
+    <line x1="120" y1="240" x2="300" y2="280"/>
+
+    <line x1="300" y1="80" x2="500" y2="115"/>
+    <line x1="300" y1="130" x2="500" y2="115"/>
+    <line x1="300" y1="180" x2="500" y2="185"/>
+    <line x1="300" y1="230" x2="500" y2="185"/>
+    <line x1="300" y1="230" x2="500" y2="255"/>
+    <line x1="300" y1="280" x2="500" y2="255"/>
+  </g>
+  <text x="96" y="332" font-size="14" font-family="Arial, sans-serif" fill="#5f5a7a">Input Layer</text>
+  <text x="266" y="332" font-size="14" font-family="Arial, sans-serif" fill="#5f5a7a">Hidden Layers</text>
+  <text x="476" y="332" font-size="14" font-family="Arial, sans-serif" fill="#5f5a7a">Output</text>
+</svg>

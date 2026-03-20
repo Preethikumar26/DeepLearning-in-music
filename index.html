@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Learning in Music Generation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      document.documentElement.setAttribute(
+        "data-theme",
+        localStorage.getItem("theme") || "light",
+      );
+    </script>
+  </head>
+  <body>
+    <div class="splash-screen" id="splashScreen" aria-hidden="true">
+      <div class="splash-content">
+        <p class="splash-eyebrow">Welcome</p>
+        <h2>Deep Learning in Music Generation</h2>
+        <p>Discover how AI composes melody, rhythm, and musical emotion.</p>
+      </div>
+    </div>
+
+    <div class="page-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <p class="eyebrow">AI & Music</p>
+          <h1>Music Generaton in Deep Learning</h1>
+          <p style="margin: 0.2rem 0 0; font-size: 0.8rem; opacity: 0.9">
+            Music Generation
+          </p>
+        </div>
+        <nav>
+          <a href="index.html" class="nav-link active">Home</a>
+          <a href="pages/introduction.html" class="nav-link"
+            >Introduction to Deep Learning</a
+          >
+          <a href="pages/music-ai.html" class="nav-link">Music and AI</a>
+          <a href="pages/models.html" class="nav-link">Deep Learning Models</a>
+          <a href="pages/representation.html" class="nav-link"
+            >Music Representation</a
+          >
+          <a href="pages/applications.html" class="nav-link">Applications</a>
+          <a href="pages/challenges.html" class="nav-link"
+            >Advantages & Challenges</a
+          >
+          <a href="pages/future.html" class="nav-link">Future of AI Music</a>
+          <a href="pages/references.html" class="nav-link"> References</a>
+        </nav>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+            Menu
+          </button>
+          <p class="project-meta">Student Academic Project</p>
+        </header>
+
+        <section class="hero card">
+          <img
+            src="images/header-ai-music.svg"
+            alt="AI and music header illustration"
+            class="hero-img"
+          />
+          <div class="hero-text">
+            <p class="eyebrow">Home</p>
+            <h2>Deep Learning in Music Generation</h2>
+            <p>
+              Artificial Intelligence is changing how music is composed,
+              performed, and experienced. From melody creation to complete
+              soundtrack production, AI systems can learn musical patterns and
+              generate original pieces with impressive structure and style.
+            </p>
+            <p>
+              Deep learning models analyze large music datasets to understand
+              rhythm, harmony, timing, and timbre. Once trained, these models
+              can produce new music by predicting what sounds should come next,
+              similar to how language models predict words.
+            </p>
+          </div>
+        </section>
+
+        <section class="grid-two">
+          <article class="card">
+            <h3>How Deep Learning Generates Music</h3>
+            <ul>
+              <li>
+                Learn patterns from MIDI, audio waveforms, or spectrograms.
+              </li>
+              <li>
+                Model long-term dependencies in melodies and chord progressions.
+              </li>
+              <li>Generate new sequences note-by-note or frame-by-frame.</li>
+              <li>
+                Condition output on prompts, genres, moods, or reference
+                melodies.
+              </li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>What You Will Learn</h3>
+            <ul>
+              <li>Core deep learning concepts and neural networks.</li>
+              <li>
+                Major model families like RNN, LSTM, GAN, and Transformers.
+              </li>
+              <li>Music data formats used in AI systems.</li>
+              <li>Applications, challenges, and future opportunities.</li>
+            </ul>
+          </article>
+        </section>
+
+        <footer class="footer">
+          <p>Deep Learning in Music Generation</p>
+          <p>By: Preethi</p>
+        </footer>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

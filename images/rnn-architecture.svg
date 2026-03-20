@@ -1,0 +1,30 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rnnGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a4bb1;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#8b7dd8;stop-opacity:0.8" />
+    </linearGradient>
+  </defs>
+  <!-- RNN cells -->
+  <rect x="40" y="60" width="30" height="30" rx="3" fill="url(#rnnGrad)" stroke="#5a4bb1" stroke-width="1.5"/>
+  <rect x="85" y="60" width="30" height="30" rx="3" fill="url(#rnnGrad)" stroke="#5a4bb1" stroke-width="1.5"/>
+  <rect x="130" y="60" width="30" height="30" rx="3" fill="url(#rnnGrad)" stroke="#5a4bb1" stroke-width="1.5"/>
+  
+  <!-- Feed-forward arrows -->
+  <path d="M 70 75 L 85 75" stroke="#5a4bb1" stroke-width="1.5" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M 115 75 L 130 75" stroke="#5a4bb1" stroke-width="1.5" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Recurrent arrows -->
+  <path d="M 70 95 Q 55 120 70 115 L 85 115" stroke="#8b7dd8" stroke-width="1.5" fill="none" stroke-dasharray="3,2" marker-end="url(#arrowhead2)"/>
+  
+  <text x="100" y="160" text-anchor="middle" font-size="12" fill="#5a4bb1" font-weight="500">RNN Cells</text>
+  
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#5a4bb1"/>
+    </marker>
+    <marker id="arrowhead2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#8b7dd8"/>
+    </marker>
+  </defs>
+</svg>

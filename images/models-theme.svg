@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-label="Music generation models illustration">
+  <rect width="760" height="360" fill="#f7f2ff"/>
+  <text x="28" y="44" font-size="24" fill="#4f3fa1" font-family="Arial, sans-serif">Model Families</text>
+  <rect x="48" y="85" width="140" height="95" rx="12" fill="#e8e2ff" stroke="#b5a8ef"/>
+  <rect x="220" y="85" width="140" height="95" rx="12" fill="#e8e2ff" stroke="#b5a8ef"/>
+  <rect x="392" y="85" width="140" height="95" rx="12" fill="#e8e2ff" stroke="#b5a8ef"/>
+  <rect x="564" y="85" width="140" height="95" rx="12" fill="#e8e2ff" stroke="#b5a8ef"/>
+  <text x="96" y="138" font-size="22" fill="#3f2f8c" font-family="Arial, sans-serif">RNN</text>
+  <text x="265" y="138" font-size="22" fill="#3f2f8c" font-family="Arial, sans-serif">LSTM</text>
+  <text x="443" y="138" font-size="22" fill="#3f2f8c" font-family="Arial, sans-serif">GAN</text>
+  <text x="585" y="138" font-size="22" fill="#3f2f8c" font-family="Arial, sans-serif">Transformer</text>
+  <path d="M110 210 C170 275, 255 168, 330 230 C410 290, 500 190, 650 250" stroke="#816dd8" stroke-width="5" fill="none"/>
+  <circle cx="110" cy="210" r="9" fill="#5a4bb1"/>
+  <circle cx="330" cy="230" r="9" fill="#5a4bb1"/>
+  <circle cx="650" cy="250" r="9" fill="#5a4bb1"/>
+</svg>

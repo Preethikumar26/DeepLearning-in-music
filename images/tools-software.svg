@@ -1,0 +1,24 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="toolGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a4bb1;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#8b7dd8;stop-opacity:0.8" />
+    </linearGradient>
+  </defs>
+  <!-- Toolbox -->
+  <rect x="35" y="70" width="130" height="50" rx="5" fill="url(#toolGrad)" opacity="0.3" stroke="#5a4bb1" stroke-width="2"/>
+  
+  <!-- Handle -->
+  <path d="M 50 70 Q 100 40 150 70" stroke="#5a4bb1" stroke-width="2.5" fill="none"/>
+  
+  <!-- Tools inside -->
+  <line x1="55" y1="85" x2="55" y2="110" stroke="#5a4bb1" stroke-width="2" stroke-linecap="round"/>
+  <rect x="52" y="105" width="6" height="8" fill="#5a4bb1"/>
+  
+  <rect x="85" y="85" width="10" height="20" rx="2" fill="#5a4bb1" opacity="0.8"/>
+  
+  <circle cx="130" cy="95" r="6" fill="none" stroke="#5a4bb1" stroke-width="2"/>
+  <line x1="130" y1="89" x2="130" y2="101" stroke="#5a4bb1" stroke-width="2"/>
+  
+  <text x="100" y="165" text-anchor="middle" font-size="12" fill="#5a4bb1" font-weight="500">Tools & Software</text>
+</svg>

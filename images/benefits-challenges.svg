@@ -1,0 +1,27 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="benefitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a4bb1;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#8b7dd8;stop-opacity:0.8" />
+    </linearGradient>
+  </defs>
+  <!-- Left side scale (benefits) -->
+  <rect x="30" y="105" width="45" height="25" fill="url(#benefitGrad)" opacity="0.6" stroke="#5a4bb1" stroke-width="2" rx="3"/>
+  <text x="52" y="123" text-anchor="middle" font-size="10" fill="#5a4bb1" font-weight="600">Benefits</text>
+  
+  <!-- Balance scale beam -->
+  <line x1="40" y1="100" x2="160" y2="100" stroke="#5a4bb1" stroke-width="4" opacity="0.5"/>
+  
+  <!-- Fulcrum -->
+  <polygon points="100,100 95,115 105,115" fill="#5a4bb1"/>
+  
+  <!-- Right side scale (challenges) -->
+  <rect x="125" y="105" width="45" height="25" fill="url(#benefitGrad)" opacity="0.6" stroke="#8b7dd8" stroke-width="2" rx="3"/>
+  <text x="147" y="123" text-anchor="middle" font-size="10" fill="#5a4bb1" font-weight="600">Challenges</text>
+  
+  <!-- Plus signs -->
+  <text x="52" y="75" text-anchor="middle" font-size="16" fill="#5a4bb1">+</text>
+  <text x="147" y="75" text-anchor="middle" font-size="16" fill="#5a4bb1">−</text>
+  
+  <text x="100" y="165" text-anchor="middle" font-size="12" fill="#5a4bb1" font-weight="500">Benefits vs Challenges</text>
+</svg>

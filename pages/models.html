@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chapter 3 | Deep Learning in Music Generation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <script>
+      document.documentElement.setAttribute(
+        "data-theme",
+        localStorage.getItem("theme") || "light",
+      );
+    </script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <p class="eyebrow">AI & Music</p>
+          <h1>Deep Learning</h1>
+          <p style="margin: 0.2rem 0 0; font-size: 0.8rem; opacity: 0.9">
+            Music Generation
+          </p>
+        </div>
+        <nav>
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="introduction.html" class="nav-link"
+            >Introduction to Deep Learning</a
+          >
+          <a href="music-ai.html" class="nav-link">Music and AI</a>
+          <a href="models.html" class="nav-link active">Deep Learning Models</a>
+          <a href="representation.html" class="nav-link"
+            >Music Representation</a
+          >
+          <a href="applications.html" class="nav-link">Applications</a>
+          <a href="challenges.html" class="nav-link">Advantages & Challenges</a>
+          <a href="future.html" class="nav-link">Future of AI Music</a>
+          <a href="references.html" class="nav-link">Chapter 8: References</a>
+        </nav>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+            Menu
+          </button>
+          <p class="project-meta">Chapter 3</p>
+        </header>
+        <section class="chapter-header card">
+          <p class="eyebrow">Chapter 3</p>
+          <h2>Deep Learning Models for Music Generation</h2>
+          <p>
+            This chapter compares major model families used for automatic
+            composition and audio generation.
+          </p>
+          <img
+            src="../images/models-theme.svg"
+            alt="Illustration of RNN, LSTM, GAN, and Transformer model families"
+            class="img-inline"
+          />
+        </section>
+
+        <div class="quick-jump">
+          <a href="#rnn">RNN</a>
+          <a href="#lstm">LSTM</a>
+          <a href="#gan">GAN</a>
+          <a href="#transformer">Transformer</a>
+        </div>
+
+        <section class="section-grid">
+          <article class="card section-card" id="rnn">
+            <span class="tag">Sequence</span>
+            <h3>RNN</h3>
+            <p>
+              Recurrent Neural Networks process sequence data step-by-step and
+              maintain hidden states. They are suitable for note-by-note
+              generation but can struggle with very long musical dependencies.
+            </p>
+            <img
+              src="../images/rnn-architecture.svg"
+              alt="RNN architecture"
+              style="max-width: 100px; height: auto; opacity: 0.8"
+            />
+          </article>
+
+          <article class="card section-card" id="lstm">
+            <span class="tag">Memory</span>
+            <h3>LSTM</h3>
+            <p>
+              Long Short-Term Memory networks improve on RNNs by using gates
+              that retain or forget information. LSTMs model longer motifs and
+              phrase-level continuity more effectively.
+            </p>
+            <img
+              src="../images/lstm-cell.svg"
+              alt="LSTM cell"
+              style="max-width: 100px; height: auto; opacity: 0.8"
+            />
+          </article>
+
+          <article class="card section-card" id="gan">
+            <span class="tag">Adversarial</span>
+            <h3>GAN</h3>
+            <p>
+              Generative Adversarial Networks train a generator against a
+              discriminator. In music tasks, GANs can produce stylistically rich
+              outputs, though training instability can be challenging.
+            </p>
+            <img
+              src="../images/gan-architecture.svg"
+              alt="GAN architecture"
+              style="max-width: 100px; height: auto; opacity: 0.8"
+            />
+          </article>
+
+          <article class="card section-card" id="transformer">
+            <span class="tag">Attention</span>
+            <h3>Transformer Models</h3>
+            <p>
+              Transformers use self-attention to capture long-range structure.
+              They are widely used in symbolic and text-conditioned music
+              generation due to strong coherence and scalability.
+            </p>
+            <img
+              src="../images/transformer-model.svg"
+              alt="Transformer model"
+              style="max-width: 100px; height: auto; opacity: 0.8"
+            />
+          </article>
+        </section>
+
+        <footer class="footer">
+          <p>Deep Learning in Music Generation</p>
+          <p>By: Preethi</p>
+        </footer>
+      </main>
+    </div>
+    <script src="../script.js"></script>
+  </body>
+</html>

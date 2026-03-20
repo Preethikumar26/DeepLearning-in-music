@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chapter 1 | Deep Learning in Music Generation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <script>
+      document.documentElement.setAttribute(
+        "data-theme",
+        localStorage.getItem("theme") || "light",
+      );
+    </script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <p class="eyebrow">AI & Music</p>
+          <h1>Deep Learning</h1>
+          <p style="margin: 0.15rem 0 0; font-size: 0.75rem; opacity: 0.9">
+            Music Generation
+          </p>
+        </div>
+        <nav>
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="introduction.html" class="nav-link active"
+            >Introduction to Deep Learning</a
+          >
+          <a href="music-ai.html" class="nav-link">Music and AI</a>
+          <a href="models.html" class="nav-link">Deep Learning Models</a>
+          <a href="representation.html" class="nav-link"
+            >Music Representation</a
+          >
+          <a href="applications.html" class="nav-link">Applications</a>
+          <a href="challenges.html" class="nav-link">Advantages & Challenges</a>
+          <a href="future.html" class="nav-link">Future of AI Music</a>
+          <a href="references.html" class="nav-link">Chapter 8: References</a>
+        </nav>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+            Menu
+          </button>
+          <p class="project-meta">Chapter 1</p>
+        </header>
+
+        <section class="chapter-header card">
+          <p class="eyebrow">Chapter 1</p>
+          <h2>Introduction to Deep Learning</h2>
+          <p>
+            This chapter introduces deep learning, neural networks, and why
+            these ideas are central to modern AI systems.
+          </p>
+          <img
+            src="../images/neural-network.svg"
+            alt="Neural network placeholder image"
+            class="img-inline"
+          />
+        </section>
+
+        <div class="quick-jump">
+          <a href="#deep-learning">Deep Learning</a>
+          <a href="#neural-networks">Neural Networks</a>
+          <a href="#importance">Importance in Modern AI</a>
+        </div>
+
+        <section class="section-grid">
+          <article class="card section-card" id="deep-learning">
+            <span class="tag">Concept</span>
+            <h3>What Is Deep Learning?</h3>
+            <p>
+              Deep learning is a subset of machine learning that uses
+              multi-layered neural networks to learn complex patterns from data.
+              Unlike rule-based systems, deep learning learns directly from
+              examples.
+            </p>
+            <img
+              src="../images/dl-layers.svg"
+              alt="Deep learning layers"
+              style="max-width: 100px; height: auto; opacity: 0.8"
+            />
+          </article>
+
+          <article class="card section-card" id="neural-networks">
+            <span class="tag">Architecture</span>
+            <h3>Neural Networks</h3>
+            <p>
+              Neural networks consist of interconnected nodes organized in
+              input, hidden, and output layers. Each connection has a weight
+              that is updated during training to improve predictions.
+            </p>
+            <img
+              src="../images/nodes-network.svg"
+              alt="Network nodes"
+              style="max-width: 100px; height: auto; opacity: 0.8"
+            />
+          </article>
+
+          <article class="card section-card" id="importance">
+            <span class="tag">AI Today</span>
+            <h3>Importance in Modern AI</h3>
+            <p>
+              Deep learning powers computer vision, speech recognition, language
+              models, and music generation. Its strength lies in representing
+              nonlinear relationships and scaling with large datasets.
+            </p>
+            <img
+              src="../images/modern-ai.svg"
+              alt="Modern AI applications"
+              style="max-width: 100px; height: auto; opacity: 0.8"
+            />
+          </article>
+        </section>
+
+        <footer class="footer">
+          <p>Deep Learning in Music Generation</p>
+          <p>By: Preethi</p>
+        </footer>
+      </main>
+    </div>
+    <script src="../script.js"></script>
+  </body>
+</html>

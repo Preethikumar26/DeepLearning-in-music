@@ -1,0 +1,24 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lstmGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a4bb1;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#8b7dd8;stop-opacity:0.8" />
+    </linearGradient>
+  </defs>
+  <!-- LSTM cell box -->
+  <rect x="40" y="50" width="120" height="100" rx="5" fill="url(#lstmGrad)" opacity="0.3" stroke="#5a4bb1" stroke-width="2"/>
+  
+  <!-- Input gate -->
+  <circle cx="60" cy="95" r="8" fill="#5a4bb1" stroke="white" stroke-width="1"/>
+  
+  <!-- Forget gate -->
+  <circle cx="100" cy="75" r="8" fill="#8b7dd8" stroke="white" stroke-width="1"/>
+  
+  <!-- Output gate -->
+  <circle cx="140" cy="95" r="8" fill="#5a4bb1" stroke="white" stroke-width="1"/>
+  
+  <!-- Cell state (horizontal line through middle) -->
+  <line x1="50" y1="100" x2="150" y2="100" stroke="#5a4bb1" stroke-width="2" opacity="0.5"/>
+  
+  <text x="100" y="165" text-anchor="middle" font-size="12" fill="#5a4bb1" font-weight="500">LSTM Cell</text>
+</svg>

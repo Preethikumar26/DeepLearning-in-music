@@ -1,0 +1,32 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ganGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a4bb1;stop-opacity:0.75" />
+      <stop offset="100%" style="stop-color:#8b7dd8;stop-opacity:0.75" />
+    </linearGradient>
+  </defs>
+  <!-- Generator -->
+  <rect x="20" y="60" width="60" height="50" rx="3" fill="url(#ganGrad)" stroke="#5a4bb1" stroke-width="2"/>
+  <text x="50" y="90" text-anchor="middle" font-size="11" fill="white" font-weight="500">Generator</text>
+  
+  <!-- Arrow -->
+  <path d="M 80 85 L 100 85" stroke="#5a4bb1" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  
+  <!-- Discriminator -->
+  <rect x="100" y="60" width="60" height="50" rx="3" fill="url(#ganGrad)" stroke="#8b7dd8" stroke-width="2"/>
+  <text x="130" y="90" text-anchor="middle" font-size="11" fill="white" font-weight="500">Discriminator</text>
+  
+  <!-- Feedback arrow -->
+  <path d="M 130 60 Q 130 40 90 40 Q 50 40 50 60" stroke="#b8a3d9" stroke-width="1.5" fill="none" stroke-dasharray="3,2" marker-end="url(#arrow2)"/>
+  
+  <text x="100" y="165" text-anchor="middle" font-size="12" fill="#5a4bb1" font-weight="500">GAN Architecture</text>
+  
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#5a4bb1"/>
+    </marker>
+    <marker id="arrow2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#b8a3d9"/>
+    </marker>
+  </defs>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="Spectrogram placeholder">
+  <rect width="720" height="360" fill="#ecf2ff"/>
+  <text x="30" y="46" font-size="24" font-family="Arial, sans-serif" fill="#1e3a8a">Spectrogram Placeholder</text>
+  <rect x="50" y="80" width="620" height="240" rx="12" fill="#ffffff" stroke="#c9d7ff"/>
+  <g>
+    <rect x="70" y="100" width="30" height="200" fill="#93c5fd"/>
+    <rect x="105" y="100" width="30" height="200" fill="#60a5fa"/>
+    <rect x="140" y="100" width="30" height="200" fill="#3b82f6"/>
+    <rect x="175" y="100" width="30" height="200" fill="#2563eb"/>
+    <rect x="210" y="100" width="30" height="200" fill="#1d4ed8"/>
+    <rect x="245" y="100" width="30" height="200" fill="#1e40af"/>
+    <rect x="280" y="100" width="30" height="200" fill="#1d4ed8"/>
+    <rect x="315" y="100" width="30" height="200" fill="#2563eb"/>
+    <rect x="350" y="100" width="30" height="200" fill="#3b82f6"/>
+    <rect x="385" y="100" width="30" height="200" fill="#60a5fa"/>
+    <rect x="420" y="100" width="30" height="200" fill="#93c5fd"/>
+    <rect x="455" y="100" width="30" height="200" fill="#fbbf24"/>
+    <rect x="490" y="100" width="30" height="200" fill="#fb923c"/>
+    <rect x="525" y="100" width="30" height="200" fill="#f97316"/>
+    <rect x="560" y="100" width="30" height="200" fill="#ea580c"/>
+    <rect x="595" y="100" width="30" height="200" fill="#c2410c"/>
+  </g>
+</svg>

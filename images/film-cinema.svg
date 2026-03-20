@@ -1,0 +1,26 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="filmGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a4bb1;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#8b7dd8;stop-opacity:0.8" />
+    </linearGradient>
+  </defs>
+  <!-- Film reel -->
+  <circle cx="100" cy="100" r="50" fill="none" stroke="#5a4bb1" stroke-width="3"/>
+  <circle cx="100" cy="100" r="35" fill="url(#filmGrad)" opacity="0.3" stroke="#5a4bb1" stroke-width="1.5"/>
+  
+  <!-- Film holes -->
+  <circle cx="85" cy="65" r="3" fill="#5a4bb1"/>
+  <circle cx="115" cy="65" r="3" fill="#5a4bb1"/>
+  <circle cx="130" cy="85" r="3" fill="#5a4bb1"/>
+  <circle cx="130" cy="115" r="3" fill="#5a4bb1"/>
+  <circle cx="115" cy="135" r="3" fill="#5a4bb1"/>
+  <circle cx="85" cy="135" r="3" fill="#5a4bb1"/>
+  <circle cx="70" cy="115" r="3" fill="#5a4bb1"/>
+  <circle cx="70" cy="85" r="3" fill="#5a4bb1"/>
+  
+  <!-- Center symbol -->
+  <path d="M 95 95 L 105 100 L 95 105 Z" fill="#5a4bb1"/>
+  
+  <text x="100" y="165" text-anchor="middle" font-size="12" fill="#5a4bb1" font-weight="500">Film & Cinema</text>
+</svg>

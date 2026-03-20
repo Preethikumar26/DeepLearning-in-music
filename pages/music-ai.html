@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chapter 2 | Deep Learning in Music Generation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <script>
+      document.documentElement.setAttribute(
+        "data-theme",
+        localStorage.getItem("theme") || "light",
+      );
+    </script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <p class="eyebrow">AI & Music</p>
+          <h1>Deep Learning</h1>
+          <p style="margin: 0.2rem 0 0; font-size: 0.8rem; opacity: 0.9">
+            Music Generation
+          </p>
+        </div>
+        <nav>
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="introduction.html" class="nav-link"
+            >Introduction to Deep Learning</a
+          >
+          <a href="music-ai.html" class="nav-link active">Music and AI</a>
+          <a href="models.html" class="nav-link">Deep Learning Models</a>
+          <a href="representation.html" class="nav-link"
+            >Music Representation</a
+          >
+          <a href="applications.html" class="nav-link">Applications</a>
+          <a href="challenges.html" class="nav-link">Advantages & Challenges</a>
+          <a href="future.html" class="nav-link">Future of AI Music</a>
+          <a href="references.html" class="nav-link">Chapter 8: References</a>
+        </nav>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+            Menu
+          </button>
+          <p class="project-meta">Chapter 2</p>
+        </header>
+        <section class="chapter-header card">
+          <p class="eyebrow">Chapter 2</p>
+          <h2>Music and Artificial Intelligence</h2>
+          <p>
+            This chapter explores how AI entered music, from early algorithms to
+            today's creative systems in industry.
+          </p>
+          <img
+            src="../images/music-ai-theme.svg"
+            alt="Timeline-style image showing history of AI in music"
+            class="img-inline"
+          />
+        </section>
+
+        <div class="quick-jump">
+          <a href="#history">History</a>
+          <a href="#algorithmic">Algorithmic Composition</a>
+          <a href="#industry">Music Industry Applications</a>
+        </div>
+
+        <section class="section-grid">
+          <article class="card section-card" id="history">
+            <span class="tag">Timeline</span>
+            <h3>History of AI in Music</h3>
+            <p>
+              Early experiments used symbolic rules to compose melodies. Over
+              time, machine learning replaced hand-written rules with
+              data-driven systems trained on large music corpora.
+            </p>
+            <img
+              src="../images/history-timeline.svg"
+              alt="Timeline of AI in music"
+              style="max-width: 100px; height: auto; opacity: 0.8"
+            />
+          </article>
+
+          <article class="card section-card" id="algorithmic">
+            <span class="tag">Composition</span>
+            <h3>Algorithmic Music Composition</h3>
+            <p>
+              Algorithmic composition uses computational methods to create
+              music. Classical examples include probabilistic models, while
+              modern systems employ neural networks for richer structure and
+              style control.
+            </p>
+            <img
+              src="../images/composition-rules.svg"
+              alt="Algorithmic composition"
+              style="max-width: 100px; height: auto; opacity: 0.8"
+            />
+          </article>
+
+          <article class="card section-card" id="industry">
+            <span class="tag">Industry</span>
+            <h3>Applications in the Music Industry</h3>
+            <p>
+              AI supports music recommendation, automatic mastering, stem
+              separation, soundtrack drafting, and fast prototyping for content
+              creators, studios, and streaming platforms.
+            </p>
+            <img
+              src="../images/music-industry.svg"
+              alt="Music industry applications"
+              style="max-width: 100px; height: auto; opacity: 0.8"
+            />
+          </article>
+        </section>
+
+        <footer class="footer">
+          <p>Deep Learning in Music Generation</p>
+          <p>By: Preethi</p>
+        </footer>
+      </main>
+    </div>
+    <script src="../script.js"></script>
+  </body>
+</html>

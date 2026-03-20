@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chapter 4 | Deep Learning in Music Generation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <script>
+      document.documentElement.setAttribute(
+        "data-theme",
+        localStorage.getItem("theme") || "light",
+      );
+    </script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <p class="eyebrow">AI & Music</p>
+          <h1>Deep Learning</h1>
+          <p style="margin: 0.2rem 0 0; font-size: 0.8rem; opacity: 0.9">
+            Music Generation
+          </p>
+        </div>
+        <nav>
+          <a href="../index.html" class="nav-link">Home</a>
+          <a href="introduction.html" class="nav-link"
+            >Introduction to Deep Learning</a
+          >
+          <a href="music-ai.html" class="nav-link">Music and AI</a>
+          <a href="models.html" class="nav-link">Deep Learning Models</a>
+          <a href="representation.html" class="nav-link active"
+            >Music Representation</a
+          >
+          <a href="applications.html" class="nav-link">Applications</a>
+          <a href="challenges.html" class="nav-link">Advantages & Challenges</a>
+          <a href="future.html" class="nav-link">Future of AI Music</a>
+          <a href="references.html" class="nav-link">Chapter 8: References</a>
+        </nav>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+            Menu
+          </button>
+          <p class="project-meta">Chapter 4</p>
+        </header>
+        <section class="chapter-header card">
+          <p class="eyebrow">Chapter 4</p>
+          <h2>Music Representation</h2>
+          <p>
+            Before generating music, AI models need a suitable format to
+            represent musical information in machine-readable form.
+          </p>
+          <img
+            src="../images/representation-theme.svg"
+            alt="Illustration comparing MIDI, piano roll, and spectrogram formats"
+            class="img-inline"
+          />
+        </section>
+
+        <div class="quick-jump">
+          <a href="#midi">MIDI</a>
+          <a href="#piano-roll">Piano Roll</a>
+          <a href="#spectrogram">Spectrograms</a>
+        </div>
+
+        <section class="section-grid">
+          <article class="card section-card" id="midi">
+            <span class="tag">Symbolic</span>
+            <h3>MIDI</h3>
+            <p>
+              MIDI stores note events such as pitch, duration, velocity, and
+              instrument. It is compact and ideal for symbolic generation tasks.
+            </p>
+            <img
+              src="../images/midi-format.svg"
+              alt="MIDI format"
+              style="max-width: 100px; height: auto; opacity: 0.8"
+            />
+          </article>
+
+          <article class="card section-card" id="piano-roll">
+            <span class="tag">Matrix</span>
+            <h3>Piano Roll</h3>
+            <p>
+              Piano roll is a time-pitch grid where activated cells indicate
+              note presence. It is suitable for convolutional or recurrent
+              architectures.
+            </p>
+            <img
+              src="../images/piano-roll.svg"
+              alt="Piano roll representation"
+              style="max-width: 100px; height: auto; opacity: 0.8"
+            />
+          </article>
+
+          <article class="card section-card" id="spectrogram">
+            <span class="tag">Audio</span>
+            <h3>Spectrograms</h3>
+            <p>
+              Spectrograms transform waveforms into time-frequency
+              representations, allowing models to learn timbre and texture for
+              raw audio synthesis.
+            </p>
+            <img
+              src="../images/spectrogram.svg"
+              alt="Spectrogram"
+              style="max-width: 100px; height: auto; opacity: 0.8"
+            />
+          </article>
+        </section>
+
+        <footer class="footer">
+          <p>Deep Learning in Music Generation</p>
+          <p>By: Preethi</p>
+        </footer>
+      </main>
+    </div>
+    <script src="../script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="timeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5a4bb1;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#8b7dd8;stop-opacity:0.6" />
+    </linearGradient>
+  </defs>
+  <!-- Timeline line -->
+  <line x1="30" y1="100" x2="170" y2="100" stroke="#5a4bb1" stroke-width="3"/>
+  
+  <!-- Timeline points -->
+  <circle cx="40" cy="100" r="6" fill="#5a4bb1" stroke="white" stroke-width="2"/>
+  <text x="40" y="125" text-anchor="middle" font-size="10" fill="#5a4bb1">1950s</text>
+  
+  <circle cx="90" cy="100" r="6" fill="#8b7dd8" stroke="white" stroke-width="2"/>
+  <text x="90" y="125" text-anchor="middle" font-size="10" fill="#5a4bb1">1980s</text>
+  
+  <circle cx="160" cy="100" r="6" fill="#5a4bb1" stroke="white" stroke-width="2"/>
+  <text x="160" y="125" text-anchor="middle" font-size="10" fill="#5a4bb1">2020s</text>
+</svg>
